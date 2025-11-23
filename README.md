@@ -1,5 +1,8 @@
 # flutter_device_identifier
 
+[![pub package](https://img.shields.io/pub/v/flutter_device_identifier.svg)](https://pub.dev/packages/flutter_device_identifier)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 A Flutter plugin to get device identifiers with proper permission handling and graceful fallbacks for modern Android and iOS restrictions.
 
 ## Features
