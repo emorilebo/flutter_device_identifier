@@ -1,0 +1,28 @@
+name: flutter_device_identifier
+description: A Flutter plugin to get device identifiers (IMEI on older Android, ANDROID_ID on newer Android, identifierForVendor on iOS) with proper permission handling.
+version: 0.1.0
+homepage: https://github.com/yourusername/flutter_device_identifier
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.flutter_device_identifier
+        pluginClass: FlutterDeviceIdentifierPlugin
+      ios:
+        pluginClass: FlutterDeviceIdentifierPlugin
+
+

@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- READ_PHONE_STATE permission for IMEI access on Android 9 and below -->
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+</manifest>
+
+
